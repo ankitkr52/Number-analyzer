@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📊Number Analyzer</h1>
+        <div class="input-section">
+            <input type="number" id= "numberInput" placeholder="Enter a number">
+            <button onclick="addNumber()">Add Number</button>
+            <br><br>
+            <button class="show-btn" onclick="showResult()">Show Result</button>
+            <button class="clear-btn" onclick="clearall()">clear All</button>
+            <button class="remove-btn" onclick="removelastnumber()">Remove</button>
+        </div>
+        <div class="number-display" id="number-display">
+            <strong>Added Number</strong><span id="numbersList"> </span>
+        </div>
+        <div class="results hidden" id="resultsSection">
+            <h3>📊 Analysis Results:</h3>
+            <div class="result-item">
+                <strong>Total Numbers:</strong><span id="totalCount"></span>
+            </div>
+            <div class="result-item">
+                <strong>Maximum:</strong><span id="maxNumber"></span>
+            </div>
+            <div class="result-item">
+                <strong>Even numbers:</strong><span id="evenNumber"></span>
+            </div>
+            <div class="result-item">
+                <strong>Odd numbers:</strong><span id="oddNumber"></span>
+            </div>
+            <div class="result-item">
+                <strong>Minimum</strong><span id="minNumber"></span>
+            </div>
+            <div class="result-item">
+                <strong>Average:</strong> <span id="avgNumber"></span>
+            </div>
+            <div class="result-item">
+                <strong>Sum:</strong> <span id="sumNumber"></span>
+            </div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
